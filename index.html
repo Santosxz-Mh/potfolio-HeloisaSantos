@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Heloísa Santos | Estudante na Área de Tecnologia</title>
+    <meta name="description" content="Portfólio profissional de estudante na área de Tecnologia da Informação.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Efeito de assinatura: brilho que acompanha o cursor -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Indicador lateral de seção -->
+    <nav class="side-dots" aria-label="Navegação por seção">
+        <button data-target="#home" aria-label="Ir para Início"></button>
+        <button data-target="#about" aria-label="Ir para Sobre Mim"></button>
+        <button data-target="#gallery" aria-label="Ir para Galeria"></button>
+        <button data-target="#resume" aria-label="Ir para Currículo"></button>
+        <button data-target="#certificates" aria-label="Ir para Certificados"></button>
+        <button data-target="#projects" aria-label="Ir para Projetos"></button>
+        <button data-target="#teaching" aria-label="Ir para Objetivos"></button>
+        <button data-target="#contact" aria-label="Ir para Contato"></button>
+    </nav>
+
+    <!-- Header/Navegação -->
+    <header class="site-header" id="site-header">
+        <div class="container nav">
+            <div class="logo">
+                <a href="#home" style="display:flex;align-items:center;gap:.5rem;">
+                    <span class="bracket">&lt;</span>Heloísa Santos<span class="bracket">/&gt;</span>
+                </a>
+            </div>
+
+            <button id="mobile-menu-button" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <div class="nav-links">
+                <a href="#home">Início</a>
+                <a href="#about">Sobre Mim</a>
+                <a href="#gallery">Galeria</a>
+                <a href="#resume">Currículo</a>
+                <a href="#certificates">Certificados</a>
+                <a href="#projects">Projetos</a>
+                <a href="#teaching">Objetivos</a>
+                <a href="#contact">Contato</a>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu container">
+            <a href="#home">Início</a>
+            <a href="#about">Sobre Mim</a>
+            <a href="#gallery">Galeria</a>
+            <a href="#resume">Currículo</a>
+            <a href="#certificates">Certificados</a>
+            <a href="#projects">Projetos</a>
+            <a href="#teaching">Objetivos</a>
+            <a href="#contact">Contato</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div data-reveal>
+                <p class="hero-role"><span id="hero-role-text"></span><span class="caret"></span></p>
+                <h1>Olá, eu sou <span class="grad-text">Heloísa Santos</span>.</h1>
+                <p class="lead">Técnica em formação em Análise e Desenvolvimento de Sistemas. Apaixonada por transformar ideias em soluções digitais através da tecnologia.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Entre em Contato</a>
+                    <a href="#projects" class="btn btn-outline">Ver Projetos</a>
+                </div>
+            </div>
+
+            <div class="hero-visual" data-reveal data-reveal-delay="2">
+                <div class="hero-blob" aria-hidden="true"></div>
+                <div class="hero-photo-frame">
+                    <img src="https://uploads.onecompiler.io/44g3k5ttx/1783565718652/WhatsApp%20Image%202026-07-08%20at%2023.54.46.jpeg" alt="Professor de Tecnologia">
+                </div>
+                <div class="hero-tag"><span>status:</span> disponível para projetos</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mim -->
+    <section id="about">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="eyebrow">&lt;Sobre /&gt;</span>
+                <h2>Sobre Mim</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text" data-reveal>
+                    <h3>Estudante de Tecnologia em Desenvolvimento</h3>
+                    <p>Olá! Meu nome é Heloísa e sou estudante do Ensino Médio com interesse na área de Tecnologia da Informação. Tenho buscado desenvolver minhas habilidades por meio de projetos acadêmicos, certificações e aprendizado contínuo, especialmente em desenvolvimento web e design de interfaces.</p>
+                    <p>Acredito que a tecnologia é uma ferramenta capaz de transformar ideias em soluções criativas e acessíveis. Por isso, estou sempre em busca de novos conhecimentos e desafios que contribuam para meu crescimento pessoal e profissional.</p>
+                </div>
+
+                <div class="about-cards" data-reveal data-reveal-delay="1">
+                    <div class="card about-card">
+                        <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h4>Formação Acadêmica</h4>
+                        <ul class="about-card-list">
+                            <li>Ensino Médio Integrado</li>
+                            <li>Técnico em Análise e Desenvolvimento de Sistemas</li>
+                            <li>SENAC Paulista</li>
+                            <li>Língua Inglesa (Nível Elementary)</li>
+                        </ul>
+                    </div>
+
+                    <div class="card about-card">
+                        <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h4>Áreas de Interesse</h4>
+                        <ul class="about-card-list">
+                            <li>Desenvolvimento Web</li>
+                            <li>UX/UI Design</li>
+                            <li>Banco de Dados</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="gallery">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="eyebrow">&lt;Galeria /&gt;</span>
+                <h2>Galeria</h2>
+                <p>Alguns momentos da minha trajetória de estudos e projetos em tecnologia.</p>
+            </div>
+
+            <!-- As imagens abaixo são placeholders. Substitua o "src" de cada uma pelo link da sua foto real. -->
+            <div class="gallery-grid">
+                <div class="gallery-item" data-reveal>
+                    <img src="https://uploads.onecompiler.io/44g3k5ttx/1785804476455/WhatsApp%20Image%202026-08-03%20at%2021.47.41.jpeg" alt="Desenvolvimento de projetos" loading="lazy" style="object-position: center 30% !important;">
+                    <span class="gallery-caption">Metodologia Prática</span>
+                </div>
+
+                <div class="gallery-item" data-reveal data-reveal-delay="1">
+                    <img src="https://uploads.onecompiler.io/44g3k5ttx/1785804177651/WhatsApp%20Image%202026-08-03%20at%2019.57.48.jpeg" alt="Evento acadêmico" loading="lazy">
+                    <span class="gallery-caption">Eventos Acadêmicos</span>
+                </div>
+
+                <div class="gallery-item" data-reveal data-reveal-delay="2">
+                    <img src="https://uploads.onecompiler.io/44g3k5ttx/1785804219913/WhatsApp%20Image%202026-08-03%20at%2019.57.48%20(1).jpeg" alt="Apresentação de projeto" loading="lazy">
+                    <span class="gallery-caption">Apresentações</span>
+                </div>
+
+                <div class="gallery-item" data-reveal>
+                    <img src="https://uploads.onecompiler.io/44g3k5ttx/1785804118996/WhatsApp%20Image%202026-08-03%20at%2020.48.41.jpeg" alt="SENAC Paulista" loading="lazy" style="object-position: center 10% !important;">
+                    <span class="gallery-caption">Atividade Extracurricular</span>
+                </div>
+
+                <div class="gallery-item" data-reveal data-reveal-delay="1">
+                    <img src="https://uploads.onecompiler.io/44g3k5ttx/1785804061047/WhatsApp%20Image%202026-08-03%20at%2020.48.40%20(1).jpeg" alt="Momentos de estudo" loading="lazy">
+                    <span class="gallery-caption">Estudos</span>
+                </div>
+
+                <div class="gallery-item" data-reveal data-reveal-delay="2">
+                    <img src="https://uploads.onecompiler.io/44g3k5ttx/1785804013151/WhatsApp%20Image%202026-08-03%20at%2021.16.40.jpeg" alt="Certificações conquistadas" loading="lazy">
+                    <span class="gallery-caption">Certificações</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Currículo -->
+    <section id="resume">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="eyebrow">&lt;Currículo /&gt;</span>
+                <h2>Currículo</h2>
+            </div>
+
+            <div class="resume-grid resume-grid-single">
+                <!-- Formação -->
+                <div class="resume-col" data-reveal>
+                    <h3><span class="card-icon"><i class="fas fa-graduation-cap"></i></span> Formação Acadêmica</h3>
+
+                    <div class="resume-item">
+                        <h4>Curso Técnico em Análise e Desenvolvimento de Sistemas</h4>
+                        <span class="period">SENAC Paulista | 2025 – 2027 (Em andamento)</span>
+                        <p>Formação sólida voltada ao desenvolvimento de sistemas, lógica de programação, modelagem de banco de dados e desenvolvimento web.</p>
+                    </div>
+
+                    <div class="resume-item">
+                        <h4>Ensino Médio</h4>
+                        <span class="period">SENAC Paulista | 2025 – 2027 (Em andamento)</span>
+                        <p>Desenvolvimento de competências gerais e participação em projetos acadêmicos com foco em inovação e tecnologia.</p>
+                    </div>
+
+                    <div class="resume-item">
+                        <h4>Curso de Inglês</h4>
+                        <span class="period">SENAC Paulista | 2025 - Em andamento</span>
+                        <p>"Desenvolvimento das habilidades de leitura, escrita, compreensão auditiva e conversação em inglês, com foco na comunicação e no vocabulário do dia a dia."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificados -->
+    <section id="certificates">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="eyebrow">&lt;Certificados /&gt;</span>
+                <h2>Certificados</h2>
+                <p>Cursos e certificações que concluí para aprimorar meus conhecimentos técnicos.</p>
+            </div>
+
+            <div class="certificates-grid">
+    <div class="cert-card" data-reveal>
+        <div class="cert-card-head">
+            <img src="https://uploads.onecompiler.io/44g3k5ttx/1785801745185/WhatsApp%20Image%202026-08-03%20at%2020.48.40.jpeg" alt="Distintivo Cibersegurança" class="cert-badge-img">
+            <span class="badge">Cisco NetAcad</span>
+        </div>
+        <h3>Introdução à Cibersegurança</h3>
+        <p>Fundamentos de segurança digital, proteção de dados, privacidade e análise de ameaças cibernéticas.</p>
+        <a href="https://drive.google.com/file/d/1o9QvDTCfSIuBU2xAUvy8dyaA2xeqbIrG/view?usp=sharing" download="Certificado-Ciberseguranca-Heloisa.pdf" class="cert-btn">
+            <i class="fas fa-download"></i> Ver Certificado
+        </a>
+    </div>
+
+    <div class="cert-card" data-reveal data-reveal-delay="1">
+        <div class="cert-card-head">
+            <img src="https://uploads.onecompiler.io/44g3k5ttx/1785801509576/WhatsApp%20Image%202026-08-03%20at%2020.48.38.jpeg" alt="Distintivo Defesa de Rede" class="cert-badge-img">
+            <span class="badge">Cisco NetAcad</span>
+        </div>
+        <h3>Defesa de Rede (Network Defense)</h3>
+        <p>Monitoramento de tráfego, detecção de intrusões, políticas de segurança e firewalls.</p>
+        <a href="https://drive.google.com/file/d/1N45_6ae4eA6EPQfh102vxgNW3DluRSic/view?usp=sharing" download="Certificado-Defesa-Rede-Heloisa.pdf" class="cert-btn">
+            <i class="fas fa-download"></i> Ver Certificado
+        </a>
+    </div>
+
+    <div class="cert-card" data-reveal data-reveal-delay="1">
+    <div class="cert-card-head">
+        <img src="https://uploads.onecompiler.io/44g3k5ttx/44x6s23xv/WhatsApp%20Image%202026-08-03%20at%2020.48.39.jpeg" alt="Distintivo Gerenciamento de Ameaças Cibernéticas" class="cert-badge-img">
+        <span class="badge">Cisco NetAcad</span>
+    </div>
+    <h3>Gerenciamento de Ameaças Cibernéticas</h3>
+    <p>Conceitos de governança em segurança cibernética, análise de riscos, políticas de segurança e estratégias para prevenção e gestão de ameaças.</p>
+    <a href="https://drive.google.com/file/d/1OOW_ml03lWwmzUqUbMZ4Wm4_gGn8QHwi/view?usp=sharing" download="Certificado-Gerenciamento-Ameacas-Heloisa.pdf" class="cert-btn">
+        <i class="fas fa-download"></i> Ver Certificado
+    </a>
+</div>
+
+    <div class="cert-card" data-reveal data-reveal-delay="2">
+        <div class="cert-card-head">
+            <img src="https://uploads.onecompiler.io/44g3k5ttx/1785801504833/WhatsApp%20Image%202026-08-03%20at%2020.48.39%20(1).jpeg" alt="Distintivo Python 1" class="cert-badge-img">
+            <span class="badge">Cisco NetAcad</span>
+        </div>
+        <h3>Fundamentos do Python 1</h3>
+        <p>Lógica de programação, tipos de dados, variáveis, estruturas condicionais, fluxos de controle e listas.</p>
+        <a href="https://drive.google.com/file/d/1ohTUo-ePmF41sCGZYfuYn8hayXQ044L8/view?usp=sharing" download="Certificado-Python-Heloisa.pdf" class="cert-btn">
+            <i class="fas fa-download"></i> Ver Certificado
+        </a>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades Técnicas -->
+    <section id="skills">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="eyebrow">&lt;Habilidades /&gt;</span>
+                <h2>Habilidades Técnicas</h2>
+                <p>Tecnologias, linguagens e ferramentas que utilizo no meu dia a dia.</p>
+            </div>
+
+            <div class="tech-grid" data-reveal>
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="" loading="lazy"></div>
+                    <span class="tech-name">HTML5</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="" loading="lazy"></div>
+                    <span class="tech-name">CSS3</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="" loading="lazy"></div>
+                    <span class="tech-name">JavaScript</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/python/3776AB" alt="" loading="lazy"></div>
+                    <span class="tech-name">Python</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" loading="lazy"></div>
+                    <span class="tech-name">MySQL</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/git/F05032" alt="" loading="lazy"></div>
+                    <span class="tech-name">Git</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/github/F8F7FB" alt="" loading="lazy"></div>
+                    <span class="tech-name">GitHub</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" alt="" loading="lazy"></div>
+                    <span class="tech-name">VS Code</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon tech-icon-fa"><i class="fas fa-laptop-code" aria-hidden="true"></i></div>
+                    <span class="tech-name">OneCompiler</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/figma/F24E1E" alt="" loading="lazy"></div>
+                    <span class="tech-name">Figma</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/canva/00C4CC" alt="" loading="lazy"></div>
+                    <span class="tech-name">Canva</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/netlify/00C7B7" alt="" loading="lazy"></div>
+                    <span class="tech-name">Netlify</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/trello/0052CC" alt="" loading="lazy"></div>
+                    <span class="tech-name">Trello</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon tech-icon-fa tech-icon-claude"><i class="fas fa-robot" aria-hidden="true"></i></div>
+                    <span class="tech-name">Claude</span>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon"><img src="https://cdn.simpleicons.org/googledocs/4285F4" alt="" loading="lazy"></div>
+                    <span class="tech-name">Google Docs</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos -->
+    <section id="projects">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="eyebrow">&lt;Projetos /&gt;</span>
+                <h2>Projetos</h2>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Projeto 1 -->
+                <div class="project-card" data-reveal>
+                    <div class="project-thumb">
+                        <img src="https://uploads.onecompiler.io/44g3k5ttx/44unycjte/LOGOTIPO%20DO%20PROJETO%20MOBILITA.png" alt="MOBILITA">
+                    </div>
+                    <div class="project-body">
+                        <h3>MOBILITA</h3>
+                        <p>O MOBILITA é um aplicativo de mobilidade acessível que também conecta os usuários a opções de lazer, restaurantes e hotéis acessíveis, reunindo tudo em um único lugar.</p>
+                        <div class="tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">Maker</span>
+                            <span class="tag">UX/UI</span>
+                            <span class="tag">Acessibilidade</span>
+                            <span class="tag">Prototipação</span>
+                        </div>
+                        <a href="https://canva.link/g85o0ih2784gh36" class="project-link">Ver projeto →</a>
+                    </div>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="project-card" data-reveal data-reveal-delay="1">
+                    <div class="project-thumb">
+                        <img src="https://uploads.onecompiler.io/44g3k5ttx/44unycjte/Logo%20-%20EstacioneAqui%20(2).png" alt="EstacioneAqui">
+                    </div>
+                    <div class="project-body">
+                        <h3>Estacione Aqui</h3>
+                        <p>O Estacione Aqui facilita a busca por estacionamentos, oferecendo informações claras, navegação intuitiva e recursos práticos para o dia a dia do motorista.</p>
+                        <div class="tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">UX/UI</span>
+                            <span class="tag">Geolocalização</span>
+                            <span class="tag">Prototipação</span>
+                            <span class="tag tag-progress">Em andamento</span>
+                        </div>
+                        <a href="https://canva.link/8hpxq1j0c2vbdi3" class="project-link">Ver projeto →</a>
+                    </div>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="project-card" data-reveal data-reveal-delay="2">
+                    <div class="project-thumb">
+                        <img src="https://uploads.onecompiler.io/44g3k5ttx/44unycjte/Logo%20DesconfIA%20(2).png" alt="DesconfIA">
+                    </div>
+                    <div class="project-body">
+                        <h3>DesconfIA</h3>
+                        <p>O DesconfIA é uma ferramenta de apoio voltada para a segurança digital, ajudando os usuários a identificar ameaças sofisticadas e tomar decisões mais seguras no ambiente online.</p>
+                        <div class="tags">
+                            <span class="tag">UX Design</span>
+                            <span class="tag">Segurança Digital</span>
+                            <span class="tag">Inteligência Artificial</span>
+                            <span class="tag tag-progress">Em andamento</span>
+                        </div>
+                        <a href="https://canva.link/s1yw5wa2aqxq1zv" class="project-link">Ver projeto →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meus Objetivos -->
+    <section id="teaching">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="eyebrow">&lt;Objetivos /&gt;</span>
+                <h2>Meus Objetivos</h2>
+            </div>
+
+            <div class="goals-grid">
+                <div class="card goal-card" data-reveal>
+                    <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Aprendizado Contínuo</h3>
+                    <p>Busco ampliar constantemente meus conhecimentos por meio de cursos, certificações e projetos práticos.</p>
+                </div>
+
+                <div class="card goal-card" data-reveal data-reveal-delay="1">
+                    <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Desenvolvimento de Projetos</h3>
+                    <p>Gosto de transformar ideias em soluções criativas, funcionais e acessíveis, colocando em prática o que aprendo.</p>
+                </div>
+
+                <div class="card goal-card" data-reveal data-reveal-delay="2">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Crescimento Profissional</h3>
+                    <p>Meu objetivo é construir uma carreira na área de Tecnologia da Informação, desenvolvendo habilidades técnicas e colaborativas.</p>
+                </div>
+            </div>
+
+            <div class="trajectory" data-reveal>
+                <h3>Minha trajetória</h3>
+                <p>Cada etapa da minha trajetória representa uma oportunidade de aprender, evoluir e construir meu futuro na área da tecnologia.</p>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <h4>2023 - 2024</h4>
+                        <p>Descobri meu interesse por tecnologia.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>2025</h4>
+                        <p>Desenvolvi meus primeiros projetos e conquistei certificações.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h4>Hoje</h4>
+                        <p>Continuo aprendendo e buscando novos desafios para crescer na área.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="eyebrow">&lt;Contato /&gt;</span>
+                <h2>Contato</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info" data-reveal>
+                    <h3>Entre em Contato</h3>
+                    <p>Estou em busca de oportunidades para aprender, colaborar e desenvolver projetos que contribuam para minha evolução na área de tecnologia.</p>
+
+                    <div class="contact-item">
+                        <div class="card-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>heloisaa.santos00@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="card-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4>Telefone</h4>
+                            <p>+55 (81) 9 9865-0355</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Localização</h4>
+                            <p>Paulista, Pernambuco</p>
+                        </div>
+                    </div>
+
+                    <p class="social-title">Redes Sociais</p>
+                    <div class="social-row">
+                        <a href="https://www.linkedin.com/in/heloísa-santos-843aa1421?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://github.com/Santosxz-Mh" class="social-link" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.instagram.com/hs.santox_?igsh=MTJ3aGpkMGJsdDE3Mg==" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div data-reveal data-reveal-delay="1">
+                    <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+                        <input type="hidden" name="access_key" value="cd0980b7-7a4c-4ef8-a877-638ebafe1f24">
+
+                        <div class="form-group">
+                            <label for="name">nome</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">assunto</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">mensagem</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem</button>
+                        <p id="form-message"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Relógio -->
+    <section class="clock-section">
+        <div class="container">
+            <div class="clock-box">
+                <span class="clock-label">Horário Atual</span>
+                <p class="clock-value"><span class="dot" aria-hidden="true"></span><span id="clock">00:00:00</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>Heloísa <span class="grad-text">Santos</span></h3>
+                    <p>Técnica em formação em Análise e Desenvolvimento de Sistemas. Apaixonada por transformar ideias em soluções digitais através da tecnologia.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre Mim</a></li>
+                        <li><a href="#gallery">Galeria</a></li>
+                        <li><a href="#resume">Currículo</a></li>
+                        <li><a href="#certificates">Certificados</a></li>
+                        <li><a href="#projects">Projetos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li><span>heloisaa.santos00@gmail.com</span></li>
+                        <li><span>+55 (81) 9 9865-0355</span></li>
+                        <li><span>Paulista, Pernambuco</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Heloísa Santos. Todos os direitos reservados.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" aria-label="ResearchGate"><i class="fab fa-researchgate"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
